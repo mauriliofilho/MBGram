@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MBGram</string>
+    <string name="welcome_message">Welcome to MBGram - Telegram Client with iOS Style</string>
+</resources>
