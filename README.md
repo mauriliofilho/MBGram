@@ -14,6 +14,8 @@ This is a basic Android Gradle project setup ready for Telegram source integrati
 ./gradlew assembleDebug
 ```
 
+For detailed build instructions, see [BUILD.md](BUILD.md).
+
 ## Project Structure
 - `/app` - Main application module
 - `/gradle` - Gradle wrapper files
@@ -34,3 +36,6 @@ This project will be based on Telegram's source code and follows GPL v2 or later
 
 ## Credits
 Based on the official [Telegram Android](https://github.com/DrKLO/Telegram) source code.
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribute to this project.
